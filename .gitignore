@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project data and results
+data/
+artifacts/
+models/
+results/
+
+# Trained model files
+*.keras
+*.h5
+*.onnx
+
+# Google Colab and Jupyter
+.ipynb_checkpoints/
+
+# macOS files
+.DS_Store
+
+# Environment variables
+.env
